@@ -1,0 +1,145 @@
+[
+  {
+    "name": "biochem-final-solution.pdf",
+    "pages": 6,
+    "bytes": 1454969,
+    "sha256": "ed0d9a95d8ff70efdc14e00f536f80bffd326e9df591049e0e4419e8b922930c",
+    "file": "biochemistry-final-solutions.pdf",
+    "title": "Biochemistry final exam — solutions",
+    "subject": "Biochemistry",
+    "kind": "Solutions",
+    "description": "Answers to the nonribosomal peptide and selenium-metabolism problems."
+  },
+  {
+    "name": "Biochemistry exam1.pdf",
+    "pages": 14,
+    "bytes": 1229853,
+    "sha256": "225d41454e8ef3ac38d254ae8761d363e0983839458381c45e14248535462741",
+    "file": "biochemistry-nucleotide-exam.pdf",
+    "title": "Nucleotide biosynthesis and one-carbon metabolism",
+    "subject": "Biochemistry",
+    "kind": "Practice exam",
+    "description": "English-language exam; cover dated IChO 2025, July 2."
+  },
+  {
+    "name": "Biochemistry-Final-version2-Word.pdf",
+    "pages": 12,
+    "bytes": 1196035,
+    "sha256": "92c55f8b975fd383887de17e293be831c6ccb77b1451caa06349ab5c95a41763",
+    "file": "biochemistry-final-exam.pdf",
+    "title": "Biochemistry final exam",
+    "subject": "Biochemistry",
+    "kind": "Exam",
+    "description": "Nonribosomal peptides and selenium metabolism. Cover dated 1404."
+  },
+  {
+    "name": "Biochemistry-midterm exam.pdf",
+    "pages": 9,
+    "bytes": 5929810,
+    "sha256": "edff0ccfb77d1b9099475c00603019771fa870b9aa73a074f36c44cf4640c7e9",
+    "file": "biochemistry-midterm-annotated.pdf",
+    "title": "Biochemistry midterm — annotated answers",
+    "subject": "Biochemistry",
+    "kind": "Annotated exam",
+    "description": "Thyroid hormones and coenzyme-dependent mechanisms."
+  },
+  {
+    "name": "Coenzymes (2).pdf",
+    "pages": 32,
+    "bytes": 5573696,
+    "sha256": "90dbc3ad302644287009a66481fc98c1ad99be75340bc68e421c7c792ce2927b",
+    "file": "coenzymes-redox.pdf",
+    "title": "Coenzymes: redox reactions and metalloenzymes",
+    "subject": "Biochemistry",
+    "kind": "Class notes",
+    "description": "NAD, flavins, quinones, iron–sulfur clusters and oxygenases."
+  },
+  {
+    "name": "Cu^(+)+Cu^(2+)-(Cu^(3+)).pdf",
+    "pages": 17,
+    "bytes": 5135809,
+    "sha256": "1fb134d3c2798a1ffdd5302ad06c2feb10ab42f22853806279b4ef85b7377c15",
+    "file": "coenzymes-group-transfer.pdf",
+    "title": "Coenzymes: radicals and group transfer",
+    "subject": "Biochemistry",
+    "kind": "Class notes",
+    "description": "Copper enzymes, vitamin B12, SAM, PLP, TPP, folate and biotin."
+  },
+  {
+    "name": "DACHA.pdf",
+    "pages": 24,
+    "bytes": 3920898,
+    "sha256": "02681cf87b06f7c2b41eb4b9d3858d81982d5e80f6d0a4982fc217eea5d74582",
+    "file": "organic-synthesis-worked-notes.pdf",
+    "title": "Organic synthesis — worked problems and mechanisms",
+    "subject": "Organic chemistry",
+    "kind": "Class notes",
+    "description": "Worked routes corresponding to the total-synthesis handout, with additional reaction mechanisms."
+  },
+  {
+    "name": "HMO.pdf",
+    "pages": 20,
+    "bytes": 3443017,
+    "sha256": "d3649a194c32922a48d93323a11671a64f8fa4b0cdb50fe60a4bb2deed70dabc",
+    "file": "carbohydrates-organic-problems.pdf",
+    "title": "Carbohydrates and organic reaction problems",
+    "subject": "Biochemistry",
+    "kind": "Class notes",
+    "description": "HMO carbohydrate problems, followed by organic synthesis and reaction mechanisms."
+  },
+  {
+    "name": "Meerwein.pdf",
+    "pages": 2,
+    "bytes": 205349,
+    "sha256": "0d2aaf0658c6093b75401e00c24e108ea32513647e696c2a3ce5179418dfdd56",
+    "file": "meerwein-ester-problem.pdf",
+    "title": "Meerwein’s ester: structure and synthesis",
+    "subject": "Organic chemistry",
+    "kind": "Problem sheet",
+    "description": "Structure elucidation using NMR data and multistep synthesis."
+  },
+  {
+    "name": "Metabolic Burhways.pdf",
+    "pages": 10,
+    "bytes": 3811390,
+    "sha256": "fc83d1f41c40eaccb2734830658f07288ec33376848b9142f2570f3001ae07de",
+    "file": "metabolic-pathways.pdf",
+    "title": "Metabolic pathways",
+    "subject": "Biochemistry",
+    "kind": "Class notes",
+    "description": "Carbohydrates, glycolysis, the pentose phosphate pathway and the citric acid cycle."
+  },
+  {
+    "name": "New Note (2).pdf",
+    "pages": 20,
+    "bytes": 3070331,
+    "sha256": "d631f8b397f727d172f79d024c86b11e719605129103826429f6fd026caf94dc",
+    "file": "organic-redox-organometallics.pdf",
+    "title": "Organic reductions and organometallic reactions",
+    "subject": "Organic chemistry",
+    "kind": "Class notes",
+    "description": "Hydride reagents, hydrogenation, organoboron and organocopper chemistry."
+  },
+  {
+    "name": "Total_syn.pdf",
+    "pages": 3,
+    "bytes": 1097891,
+    "sha256": "0a68dd4e996e103332f8bfe36eb7a3c298ebf4c1dc2e51f4042f744208c40ceb",
+    "file": "total-synthesis-problems.pdf",
+    "title": "Total synthesis — problem sheet",
+    "subject": "Organic chemistry",
+    "kind": "Problem sheet",
+    "description": "Three handwritten multistep synthesis problems."
+  },
+  {
+    "name": "√^oh(^is_^( ).pdf",
+    "pages": 10,
+    "bytes": 5078775,
+    "sha256": "43737fe9761bb43e1a82e055483e59d3d968181157344e70cbe93670c6735482",
+    "file": "mass-spectrometry.pdf",
+    "title": "Mass spectrometry and fragmentation mechanisms",
+    "subject": "Spectroscopy",
+    "kind": "Class notes",
+    "description": "Fragmentation patterns, rearrangements and interpretation of mass spectra."
+  }
+]
