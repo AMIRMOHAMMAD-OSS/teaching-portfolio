@@ -26,4 +26,19 @@ Chemistry: IChO 2023–2026. Biology and AI: 2027.
 
 [Biochemistry exam and solutions — 18 pages](materials/chemistry/2026/biochemistry-final-with-solutions.pdf)
 
+## Chemistry 2025
+
+### Class notes
+
+- [Organic chemistry — 16 pages](materials/chemistry/2025/organic-chemistry-class-notes.pdf)
+
+### Class practice questions
+
+- [Organic chemistry and biochemistry — 34 pages](materials/chemistry/2025/class-practice-questions.pdf)
+- [Mass spectrometry and structure elucidation — 20 pages](materials/chemistry/2025/mass-spectrometry-practice.pdf)
+
+### Final exam
+
+[Organic chemistry — 11 pages](materials/chemistry/2025/organic-chemistry-final-exam.pdf), including reference sheets.
+
 Other years and subjects: materials to be added.

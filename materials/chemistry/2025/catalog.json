@@ -1,0 +1,184 @@
+[
+  {
+    "file": "organic-chemistry-class-notes.pdf",
+    "title": "Organic chemistry class notes",
+    "pages": 16,
+    "sources": [
+      {
+        "name": "New Note (3).pdf",
+        "title": "Enolate chemistry, aldol reactions and asymmetric reductions",
+        "pages": 10,
+        "output_pages": [
+          1,
+          10
+        ],
+        "sha256": "4c5058191fb087bd6bd8dec9c4867f67319f9a1dc7a1051de617ee5a4571ed3e"
+      },
+      {
+        "name": "3 l⋅1₃⋅sM _ ,((2)2^1.1.pdf",
+        "title": "Stereoselective aldol reactions and chiral auxiliaries",
+        "pages": 6,
+        "output_pages": [
+          11,
+          16
+        ],
+        "sha256": "0c7409273deb17331395d1fb3b4a1a5ea085546cb9011696a7b4b3f7e95ae87e"
+      }
+    ],
+    "bytes": 10237781,
+    "sha256": "695c9fd651a9aa27dcbc2fbcc0d61fae01e047512e262bcb5d4f1aaff6e5aa07",
+    "alternate_sources": [
+      {
+        "name": "New Note (4).pdf",
+        "pages": 6,
+        "covered_by": "New Note (3).pdf",
+        "note": "Earlier, shorter export. Content is covered by the longer export used in the merged notes."
+      }
+    ]
+  },
+  {
+    "file": "class-practice-questions.pdf",
+    "title": "Organic chemistry and biochemistry practice questions",
+    "pages": 34,
+    "sources": [
+      {
+        "name": "Fatty_acids_are_one_of_the_main_energy_sources_and_storage_forms.pdf",
+        "title": "Fatty acid transport and metabolism",
+        "pages": 3,
+        "output_pages": [
+          1,
+          3
+        ],
+        "sha256": "8a3aad412efd8ff95e3f5c924dcd161fbda1567d72b915c3f42d08d91793f42f"
+      },
+      {
+        "name": "__سوالات آلی 2_.pdf",
+        "title": "Carbohydrates and Kedarcidin synthesis",
+        "pages": 3,
+        "output_pages": [
+          4,
+          6
+        ],
+        "sha256": "e5ebe4873d2f367c823aaf728f887783d53e457e71b561db875a2c3267a501dc"
+      },
+      {
+        "name": "complete all the missing intermediates (3) (1).pdf",
+        "title": "Organometallic catalytic cycles",
+        "pages": 12,
+        "output_pages": [
+          7,
+          18
+        ],
+        "sha256": "5bff8c5eef853469e946952952af14706849b37acd7d6d30e4ec88c3d81658a1"
+      },
+      {
+        "name": "Exploring the synthetic potential of terpenes (2).pdf",
+        "title": "Terpene synthesis, first exercise",
+        "pages": 1,
+        "output_pages": [
+          19,
+          19
+        ],
+        "sha256": "b9b391fee4212e56f5d2b00866aaf4b792e9ad0aae222a8e5ed408b7c66ea41b"
+      },
+      {
+        "name": "Exploring the synthetic potential of terpenes.pdf",
+        "title": "Terpene synthesis, first exercise with annotations",
+        "pages": 1,
+        "output_pages": [
+          20,
+          20
+        ],
+        "sha256": "2efc4d90695bbc1408d200c6a51e1741171e0992d7ad4af52be75ab624b8d6a0"
+      },
+      {
+        "name": "Exploring the synthetic potential of terpene2 (2).pdf",
+        "title": "Terpene synthesis, second exercise",
+        "pages": 1,
+        "output_pages": [
+          21,
+          21
+        ],
+        "sha256": "3f4547a8d4f065dc263620213178dc462085cf5e3f033abfb7a99bc2c075ccd8"
+      },
+      {
+        "name": "Exploring the synthetic potential of terpene2.pdf",
+        "title": "Terpene synthesis, second exercise with annotations",
+        "pages": 1,
+        "output_pages": [
+          22,
+          22
+        ],
+        "sha256": "68a7129dec233b1c6db13d4fa4d7ea22309e1819113af8596c632a516300e4dd"
+      },
+      {
+        "name": "Sterpurene.pdf",
+        "title": "Sterpurene synthesis",
+        "pages": 2,
+        "output_pages": [
+          23,
+          24
+        ],
+        "sha256": "7eae6a12f5cb54d3bedc0597f85c9cab71c3cf3c5e28d92c71324a94378d8cdf"
+      },
+      {
+        "name": "توتال سنتر Ingenol.pdf",
+        "title": "Ingenol synthesis",
+        "pages": 4,
+        "output_pages": [
+          25,
+          28
+        ],
+        "sha256": "89f5cb2cc3257a406e3823d42e8e93c7a9712c4b5175e512023cb34fe518032c"
+      },
+      {
+        "name": "A new alternative for LSD.pdf",
+        "title": "A new alternative for LSD",
+        "pages": 5,
+        "output_pages": [
+          29,
+          33
+        ],
+        "sha256": "41c0b0ef9199071acc995c3b0de1a22f56c288996cfd8725c3f162be8baed072"
+      },
+      {
+        "name": "photo_2026-11-30_11-27-32.jpg",
+        "title": "Cortistatin A and J synthesis",
+        "pages": 1,
+        "output_pages": [
+          34,
+          34
+        ],
+        "sha256": "a97d0b08af3f0c915f66a2a87a319b4fa6927d1db9ae4399e09b444733524f30"
+      }
+    ],
+    "bytes": 11210979,
+    "sha256": "a493ba55aff42b2967e7f3de15eac9980cf16c03330be20e51dd58e8220691ca"
+  },
+  {
+    "file": "mass-spectrometry-practice.pdf",
+    "title": "Mass spectrometry practice questions",
+    "pages": 20,
+    "sources": [
+      {
+        "name": "Untitled.pdf",
+        "sha256": "1f6d67df325083f63405a5c41312b5d4dbdd4f8bae3388e0cccdf37e946e1c84"
+      }
+    ],
+    "bytes": 4179377,
+    "sha256": "1f6d67df325083f63405a5c41312b5d4dbdd4f8bae3388e0cccdf37e946e1c84"
+  },
+  {
+    "file": "organic-chemistry-final-exam.pdf",
+    "title": "Organic chemistry final exam with reference sheets",
+    "pages": 11,
+    "sources": [
+      {
+        "name": "سوالات شیمی آلی .pdf",
+        "sha256": "e887ac44984f81c51943707bdbaec8e90a659ba688c7cd2f03cc67d42b4c0fd8"
+      }
+    ],
+    "bytes": 1014740,
+    "sha256": "e887ac44984f81c51943707bdbaec8e90a659ba688c7cd2f03cc67d42b4c0fd8"
+  }
+]
