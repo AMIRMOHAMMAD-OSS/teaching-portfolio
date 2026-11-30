@@ -28,6 +28,11 @@ Chemistry: IChO 2023–2026. Biology and AI: 2027.
 
 ## Chemistry 2025
 
+### Video samples
+
+- [Asymmetric synthesis — Video sample 1](https://drive.google.com/file/d/1YNNYO0v3LY5kLfwJSFd8Ksi_kNs1-n5N/view)
+- [Asymmetric synthesis — Video sample 2](https://drive.google.com/file/d/1bVz3MbODqC4jcoA3mpqIhdkdqr20vF3y/view)
+
 ### Class notes
 
 - [Organic chemistry — 16 pages](materials/chemistry/2025/organic-chemistry-class-notes.pdf)
