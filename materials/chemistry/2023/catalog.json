@@ -1,0 +1,85 @@
+[
+  {
+    "file": "photochemistry-class-notes.pdf",
+    "title": "Photochemistry and photoredox catalysis",
+    "pages": 36,
+    "bytes": 5555453,
+    "sha256": "4e7f1e5424a5bc25bc86adc394e7529ebb514d7db29e2944d81e2434912a39bc",
+    "sections": [
+      {
+        "title": "Visible-light photochemistry and photoredox catalysis",
+        "output_pages": [
+          1,
+          30
+        ]
+      },
+      {
+        "title": "Photochemical cyclizations and electron transfer",
+        "output_pages": [
+          31,
+          35
+        ]
+      },
+      {
+        "title": "Nickel and photoredox catalysis - annotated energy diagram",
+        "output_pages": [
+          36,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "file": "organic-chemistry-practice.pdf",
+    "title": "Organic chemistry and total synthesis",
+    "pages": 9,
+    "bytes": 2957650,
+    "sha256": "6fe0ff2a769fc807ba1f52cd9f208ea8f8fdef28a834caa020ac33aa54f29c2c",
+    "sections": [
+      {
+        "title": "Team Iran total synthesis challenge - May 2023",
+        "output_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "title": "Organic chemistry problems - Summer 2023",
+        "output_pages": [
+          3,
+          6
+        ]
+      },
+      {
+        "title": "Total synthesis and retrosynthesis - Summer 2023",
+        "output_pages": [
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "file": "inorganic-chemistry-practice.pdf",
+    "title": "Inorganic chemistry",
+    "pages": 10,
+    "bytes": 816013,
+    "sha256": "92a984c40aef25d5db0fdbde83cb972936aeadc5c58fdf6b4b7e10ee4ce08526",
+    "sections": [
+      {
+        "title": "Symmetry, molecular orbitals and bonding",
+        "output_pages": [
+          1,
+          4
+        ]
+      },
+      {
+        "title": "Electronic structure, unit cells and diffraction",
+        "output_pages": [
+          5,
+          10
+        ]
+      }
+    ]
+  }
+]

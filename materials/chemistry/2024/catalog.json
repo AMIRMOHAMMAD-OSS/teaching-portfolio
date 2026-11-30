@@ -1,0 +1,64 @@
+[
+  {
+    "file": "organic-chemistry-practice.pdf",
+    "title": "Organic synthesis and spectroscopy",
+    "pages": 6,
+    "bytes": 1766783,
+    "sha256": "bbf47c6d617bd135fed47ae6a9b44e0b4e2133432f6b90b4472e210a31cbea90",
+    "sections": [
+      {
+        "title": "Team Iran selection-camp challenge - December 2023",
+        "output_pages": [
+          1,
+          1
+        ]
+      },
+      {
+        "title": "Cubane synthesis and spectroscopic data",
+        "output_pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "title": "Mycophenolic acid and synthesis problems",
+        "output_pages": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "file": "inorganic-chemistry-practice.pdf",
+    "title": "Inorganic chemistry and metal identification",
+    "pages": 4,
+    "bytes": 1672437,
+    "sha256": "29ea603d623b0702aa80dbb148bdfb5d2faf1118318f7daaece0a7b9647b4426",
+    "sections": [
+      {
+        "title": "Metal identification, coordination chemistry and redox titration",
+        "output_pages": [
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "file": "selection-camp-midterm.pdf",
+    "title": "Iranian team selection-camp midterm",
+    "pages": 7,
+    "bytes": 1138909,
+    "sha256": "e385250ddba9c75f2c42f22099523da91dd764ea1382173d6220c716c9cf0eda",
+    "sections": [
+      {
+        "title": "Selection-camp midterm - winter 1402",
+        "output_pages": [
+          1,
+          7
+        ]
+      }
+    ]
+  }
+]

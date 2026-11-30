@@ -46,4 +46,26 @@ Chemistry: IChO 2023–2026. Biology and AI: 2027.
 
 [Organic chemistry — 11 pages](materials/chemistry/2025/organic-chemistry-final-exam.pdf), including reference sheets.
 
-Other years and subjects: materials to be added.
+## Chemistry 2024
+
+### Class practice questions
+
+- [Organic synthesis and spectroscopy — 6 pages](materials/chemistry/2024/organic-chemistry-practice.pdf)
+- [Metal identification and coordination chemistry — 4 pages · Persian · Adapted](materials/chemistry/2024/inorganic-chemistry-practice.pdf)
+
+### Midterm exam
+
+- [Iranian team selection-camp midterm — 7 pages · Persian · Adapted](materials/chemistry/2024/selection-camp-midterm.pdf)
+
+## Chemistry 2023
+
+### Class notes
+
+- [Photochemistry and photoredox catalysis — 36 pages](materials/chemistry/2023/photochemistry-class-notes.pdf)
+
+### Class practice questions
+
+- [Organic chemistry and total synthesis — 9 pages](materials/chemistry/2023/organic-chemistry-practice.pdf)
+- [Inorganic chemistry — 10 pages](materials/chemistry/2023/inorganic-chemistry-practice.pdf)
+
+Biology and AI materials will be added for 2027.
