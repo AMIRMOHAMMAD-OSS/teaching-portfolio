@@ -1,0 +1,61 @@
+body { margin:0; }
+#amh-academic :focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
+#amh-academic :is(article,details,#research), #mentorship { scroll-margin-top:24px; }
+#amh-academic .row { isolation:isolate; }
+#amh-academic .sheet { padding-bottom:50px; }
+#amh-academic #mentorship {
+  border-bottom:1px solid var(--rule);
+  padding:clamp(20px,3cqw,26px) 0;
+}
+#amh-academic #team-title, #amh-academic h2.materials-heading { font-size:clamp(19px,2.4cqw,22px); text-wrap:pretty; }
+#amh-academic h2.materials-heading { margin-top:24px; border:0; padding:0; }
+#amh-academic .years { margin-top:7px; }
+#mentorship .team-role { margin:10px 0 0; line-height:1.55; text-wrap:pretty; }
+#mentorship .team-photos {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+  margin-top:19px;
+}
+#mentorship .team-photos figure { margin:0; }
+#mentorship .team-photos a { display:block; }
+#mentorship .team-photos img {
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:8px;
+  aspect-ratio:4/3;
+}
+#mentorship .team-photos figcaption { margin-top:7px; color:#536575; font: 13.5px/1.45 Arial,Helvetica,sans-serif; text-wrap:pretty; }
+#mentorship .post-links { display:flex; flex-wrap:wrap; align-items:center; gap:7px 23px; margin-top:16px; font:14px/1.45 Arial,Helvetica,sans-serif; }
+#mentorship .post-links a { text-decoration:none; }
+#mentorship .post-links a:hover { text-decoration:underline; }
+@media (max-width:620px) {
+  #mentorship .team-photos { grid-template-columns:minmax(0,1fr); gap:17px; }
+  #mentorship .post-links { column-gap:16px; }
+}
+@media (pointer:coarse) {
+  #mentorship .post-links { gap:0 18px; margin-top:10px; }
+  #mentorship .post-links a { display:flex; align-items:center; min-height:44px; }
+}
+@media print {
+  #amh-academic nav { display:none; }
+  #amh-academic .entry,#mentorship,figure { break-inside:avoid; }
+}
+
+main { margin-top:42px; }
+header { margin-bottom:0; }
+header h1, h2, h3 { color:#183c57; }
+header nav { font:15px/1.4 Arial,Helvetica,sans-serif; gap:8px 24px; }
+header nav a { display:inline-flex; align-items:center; min-height:36px; text-decoration:none; }
+header nav a:hover { text-decoration:underline; }
+#team-title { margin-top:23px; line-height:1.28; text-wrap:pretty; }
+#mentorship .team-role { margin-top:13px; }
+#mentorship .post-links { font-size:15px; }
+#chemistry h2 { margin-top:33px; }
+@media (max-width:600px) {
+  main { margin-top:26px; }
+  header nav { gap:0 16px; font-size:14px; }
+  header nav a { min-height:44px; }
+  #team-title { font-size:1.34rem; margin-top:15px; }
+}
