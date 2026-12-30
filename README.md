@@ -68,4 +68,19 @@ Chemistry: IChO 2023–2026. Biology and AI: 2027.
 - [Organic chemistry and total synthesis — 9 pages](materials/chemistry/2023/organic-chemistry-practice.pdf)
 - [Inorganic chemistry — 10 pages](materials/chemistry/2023/inorganic-chemistry-practice.pdf)
 
-Biology and AI materials will be added for 2027.
+## Biology 2027
+
+### Systems Biology lecture
+
+- [Probability and biological sequences](materials/biology/2027/IBO_2027_AMMH.pdf) (PDF · 21 slides · English)
+
+### Problems
+
+- [Problem 1 — Rapamycin as a molecular glue](materials/biology/2027/IBO2027_Dore8_Problem1_AMMH.docx) (DOCX · Persian)
+- [Problem 2 — Modeling DNA with a hidden variable](materials/biology/2027/IBO2027_Dore8_Problem2_AMMH.docx) (DOCX · Persian)
+
+## AI 2027
+
+### AI in Life Sciences
+
+- [Modeling 3D molecular structures with Riemannian geometry](https://github.com/AMIRMOHAMMAD-OSS/IOAI2027--Special-Topics) (GitHub repository)
